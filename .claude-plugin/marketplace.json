@@ -1,0 +1,14 @@
+{
+  "name": "notion-dock",
+  "owner": {
+    "name": "yeseul9913"
+  },
+  "plugins": [
+    {
+      "name": "notion-dock",
+      "source": "./",
+      "description": "입력창 위에 노션 DB를 탭으로 띄워 보고 체크하는 메모"
+    }
+  ],
+  "description": "Claude Code 입력창 위에 노션 DB를 탭으로 띄우는 노션독"
+}

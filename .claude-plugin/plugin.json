@@ -1,0 +1,25 @@
+{
+  "name": "notion-dock",
+  "version": "0.1.1",
+  "description": "Claude Code 입력창 위에 내가 고른 노션 DB를 탭으로 띄워 보고, 체크하고, 고치는 메모",
+  "license": "MIT",
+  "keywords": [
+    "notion",
+    "todo",
+    "mod"
+  ],
+  "userConfig": {
+    "notionServer": {
+      "type": "string",
+      "title": "노션 연결 이름",
+      "description": "비워 두면 자동으로 찾습니다. 찾지 못할 때만 /mcp에 보이는 노션 연결 이름을 적어 주세요.",
+      "default": ""
+    }
+  },
+  "author": {
+    "name": "yeseul9913",
+    "url": "https://github.com/yeseul9913"
+  },
+  "homepage": "https://github.com/yeseul9913/notion_dock",
+  "repository": "https://github.com/yeseul9913/notion_dock"
+}
